@@ -22,7 +22,7 @@ leaves out is WiFi, LTE, Bluetooth, the USB hub and the Stream Deck dock, none o
 | Charging | USB-C PD (60 W+ charger; 100 W for the fastest charge), runs while charging, no break when unplugged |
 | Network | Ethernet on a keystone jack in the back wall |
 | Cooling | 3 Noctua fans (one in, two out), on the H5's own fan control |
-| Size | about 296 x 203 x 117 mm (W x H x D) + 36 mm handle |
+| Size | about 296 x 203 x 117 mm (W x H x D) + 44 mm handle |
 | Weight | about 2.7 kg (estimate) |
 
 > ## Status: read this first
@@ -239,7 +239,7 @@ recommended (softens around 55 °C). 0.2 mm layers, 4 walls, 15-25 % infill. Abo
 |---|---|---|---|
 | `1-shell.3mf` | the shell (frame, walls, battery bay, mounts) | **yes, on build plate only** | prints on its back; the biggest print, roughly 7-9 h |
 | `2-front-plate.3mf` | front plate (holds the screen and the computer) | no | face down |
-| `3-handle-and-feet.3mf` | handle + 2 feet | no | on their sides |
+| `3-handle-and-feet.3mf` | handle + 2 feet | **yes for the handle, on build plate only** | the handle stands UPRIGHT, feet on their sides; the support fills the grip opening and pulls out through either end. A brim helps: the handle only touches the plate on its two feet |
 | `4-screen-button-caps.3mf` | 4 screen button caps | try without; tree supports if the small lugs droop | tiny parts: brim helps |
 
 **Measure your screen before you print the shell.** The frame, the button cap positions and the opening for the
@@ -251,6 +251,8 @@ After printing, clean up the screen button holes so the caps turn freely.
 
 Tools: soldering iron with a heat-set insert tip, small screwdrivers / 2 mm hex key, Dupont crimper, ferrule crimper,
 DEUTSCH size-20 crimper, wire stripper, multimeter.
+
+The handle prints standing up so that no face you see or hold comes off the textured plate: the only parts touching it are the two feet, which end up hidden against the shell top.
 
 1. **Heat-set inserts.** M3: front plate (4 on the computer's standoffs, 5 in the screw tabs), shell (4 converter
    standoffs on the right wall, 4 charger standoffs on the LEFT wall), handle (4), feet (2 each). M2: shell back wall
