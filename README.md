@@ -54,6 +54,7 @@ leaves out is WiFi, LTE, Bluetooth, the USB hub and the Stream Deck dock, none o
 | [`print/`](print) | **Slicer-ready `.3mf` files**, one per print job, parts already laid flat |
 | [`stl/`](stl) | the same parts as STL, in their assembled positions (GitHub shows them in 3D) |
 | [`cable/`](cable) | the CAN breakout cable: parts, pinout, lengths, build |
+| [`wiring/`](wiring) | wiring poster (`dash-bench-box-poster.png` / `.pdf`) and wire-by-wire sheets (open `index.html`; `wirelist.csv` lists every lead) |
 | [`bom.csv`](bom.csv) | the parts list below as a spreadsheet |
 | [`images/`](images) | the pictures on this page |
 
@@ -221,7 +222,7 @@ it bolts behind the back wall and its connectors come through it.
 - **A 4-way DIP switch** in line with the USB ports, between them and the CAN connector: one lever per bus puts a
   120 Ω terminator across that bus's H and L. Reading the back of the box from the left, the levers are ENGINE,
   BODY, TRANS, TYRE - the same order as the CAN connector's label - and the switch's own 1-4 match that.
-- **Ethernet** is not on this board: it is a keystone jack clipped into the wall above the FRONT port.
+- **Ethernet** is not on this board: it is a keystone jack clipped into the wall above the CAN (DTM) port.
 
 **Charger board** (52 x 68 mm) and **converter board**: the same two boards as the
 [Bench Box V2](https://github.com/LionheadGuy/bench-box-v2), unchanged. USB-C in at 20 V, 4S charging at 16.4 V with
@@ -314,7 +315,15 @@ USB-C charger ──> CHARGER BOARD ── J2 battery ── 10 A fuse ── BM
 dongle; the three header USB ports = LEFT, RIGHT and REAR cameras. The power button and its LED take the header's
 power-button and ground pins, as on the Bench Box V2.
 
-Wire-by-wire sheets like the Bench Box V2's are not drawn for this box yet.
+**Every lead, wire by wire:** [`wiring/`](wiring) has the poster (`dash-bench-box-poster.png` / `.pdf`) and three
+sheets - P power, D data, video and CAN, C controls, fans and antenna - with `wirelist.csv` listing all 46 leads.
+Lengths are TBD and the gauges and colours are proposed, so treat them as the plan, not as a cut list.
+
+Two things the sheets will tell you that this page does not. The camera leads from the header carry **three** wires,
+not four: each port's 5 V comes from the rear I/O board's own buck, so leave the lead's 5 V wire out of the housing.
+And those three header cameras are the least proven path in the box - 480 Mbit/s over Dupont and loose wire - so
+test all three at once before you rely on them; if they drop frames, move them to the computer's three rear USB 2.0
+ports and give the dongle and GPS board the header instead. The board is the same either way.
 
 ## First start
 

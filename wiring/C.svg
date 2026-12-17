@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1338 696" width="1338" height="696" font-family="Segoe UI, Arial, sans-serif">
+<rect width="1338" height="696" fill="#ffffff"/>
+<text x="24.0" y="36.0" font-size="24" text-anchor="start" font-weight="bold" fill="#222">C  Controls, fans and antenna: rough wiring diagram</text>
+<text x="24.0" y="60.0" font-size="12.5" text-anchor="start" font-weight="normal" fill="#333">The front-strip button, the three fans on one header, and the one antenna lead this box has.</text>
+<rect x="24" y="72" width="1290" height="26" rx="4" fill="#fff4d6" stroke="#e0b44c"/>
+<text x="34.0" y="90.0" font-size="12" text-anchor="start" font-weight="normal" fill="#7a5a00">ROUGH: lengths TBD. Wire count, gauges (AWG) and colours are PROPOSED and will change before the build-ready drawing. 9 wires. Generated 2026-12-17 from wiring.py.</text>
+<text x="24.0" y="142.0" font-size="11" text-anchor="start" font-weight="bold" fill="#666">FROM</text>
+<text x="824.0" y="142.0" font-size="11" text-anchor="start" font-weight="bold" fill="#666">TO</text>
+<text x="549.0" y="156.0" font-size="11" text-anchor="middle" font-weight="normal" fill="#999" font-style="italic">bundle length TBD</text>
+<rect x="24" y="168" width="250" height="88" rx="6" fill="#dfe9f7" stroke="#2c3e50" stroke-width="1.5"/>
+<text x="32.0" y="183.0" font-size="12.5" text-anchor="start" font-weight="bold" fill="#222">H5 24-pin header</text>
+<text x="32.0" y="197.0" font-size="10.5" text-anchor="start" font-weight="normal" fill="#555" font-style="italic">ONE 2 x 12 Dupont housing on the whole header</text>
+<rect x="24" y="272" width="250" height="44" rx="6" fill="#dfe9f7" stroke="#2c3e50" stroke-width="1.5"/>
+<text x="32.0" y="287.0" font-size="12.5" text-anchor="start" font-weight="bold" fill="#222">ODROID H5 (dash computer)</text>
+<text x="32.0" y="301.0" font-size="10.5" text-anchor="start" font-weight="normal" fill="#555" font-style="italic">front plate standoffs, heatsink to the back</text>
+<rect x="24" y="332" width="250" height="140" rx="6" fill="#e4f3e4" stroke="#2c3e50" stroke-width="1.5"/>
+<text x="32.0" y="347.0" font-size="12.5" text-anchor="start" font-weight="bold" fill="#222">3-way fan splitter (NA-SC1)</text>
+<text x="32.0" y="361.0" font-size="10.5" text-anchor="start" font-weight="normal" fill="#555" font-style="italic">on the H5 fan header</text>
+<rect x="24" y="488" width="250" height="44" rx="6" fill="#dfe9f7" stroke="#2c3e50" stroke-width="1.5"/>
+<text x="32.0" y="503.0" font-size="12.5" text-anchor="start" font-weight="bold" fill="#222">GPS board (ours)</text>
+<text x="32.0" y="517.0" font-size="10.5" text-anchor="start" font-weight="normal" fill="#555" font-style="italic">bench-box/gps: u-blox NEO-M9N, left of the bay on four M3 standoffs</text>
+<rect x="824" y="168" width="270" height="88" rx="6" fill="#e4f3e4" stroke="#2c3e50" stroke-width="1.5"/>
+<text x="832.0" y="183.0" font-size="12.5" text-anchor="start" font-weight="bold" fill="#222">Power button + ring LED</text>
+<text x="832.0" y="197.0" font-size="10.5" text-anchor="start" font-weight="normal" fill="#555" font-style="italic">12 mm, front strip under the screen</text>
+<rect x="824" y="272" width="270" height="44" rx="6" fill="#e4f3e4" stroke="#2c3e50" stroke-width="1.5"/>
+<text x="832.0" y="287.0" font-size="12.5" text-anchor="start" font-weight="bold" fill="#222">3-way fan splitter (NA-SC1)</text>
+<text x="832.0" y="301.0" font-size="10.5" text-anchor="start" font-weight="normal" fill="#555" font-style="italic">on the H5 fan header</text>
+<rect x="824" y="332" width="270" height="44" rx="6" fill="#e4f3e4" stroke="#2c3e50" stroke-width="1.5"/>
+<text x="832.0" y="347.0" font-size="12.5" text-anchor="start" font-weight="bold" fill="#222">Intake fan NF-A9x14</text>
+<text x="832.0" y="361.0" font-size="10.5" text-anchor="start" font-weight="normal" fill="#555" font-style="italic">back wall, over the H5 heatsink</text>
+<rect x="824" y="380" width="270" height="44" rx="6" fill="#e4f3e4" stroke="#2c3e50" stroke-width="1.5"/>
+<text x="832.0" y="395.0" font-size="12.5" text-anchor="start" font-weight="bold" fill="#222">Exhaust fan NF-A6x15 (1)</text>
+<text x="832.0" y="409.0" font-size="10.5" text-anchor="start" font-weight="normal" fill="#555" font-style="italic">top, left half</text>
+<rect x="824" y="428" width="270" height="44" rx="6" fill="#e4f3e4" stroke="#2c3e50" stroke-width="1.5"/>
+<text x="832.0" y="443.0" font-size="12.5" text-anchor="start" font-weight="bold" fill="#222">Exhaust fan NF-A6x15 (2)</text>
+<text x="832.0" y="457.0" font-size="10.5" text-anchor="start" font-weight="normal" fill="#555" font-style="italic">top, right half</text>
+<rect x="824" y="488" width="270" height="44" rx="6" fill="#e4f3e4" stroke="#2c3e50" stroke-width="1.5"/>
+<text x="832.0" y="503.0" font-size="12.5" text-anchor="start" font-weight="bold" fill="#222">GPS antenna bulkhead</text>
+<text x="832.0" y="517.0" font-size="10.5" text-anchor="start" font-weight="normal" fill="#555" font-style="italic">SMA in the back wall, left of the exhaust fans</text>
+<line x1="274" y1="179.0" x2="824" y2="179.0" stroke="#333" stroke-width="5.5"/><line x1="274" y1="179.0" x2="824" y2="179.0" stroke="#f4d03f" stroke-width="4"/>
+<text x="282.0" y="174.0" font-size="10.5" text-anchor="start" font-weight="normal" fill="#222">C-001  POWER BUTTON   24 AWG   YE</text>
+<text x="816.0" y="174.0" font-size="10" text-anchor="end" font-weight="normal" fill="#666" font-style="italic">momentary to ground = Windows power button</text>
+<text x="268.0" y="183.0" font-size="10" text-anchor="end" font-weight="normal" fill="#1f3a5f">pin 17 PWR_BTN#</text>
+<line x1="274" y1="201.0" x2="824" y2="201.0" stroke="#333" stroke-width="5.5"/><line x1="274" y1="201.0" x2="824" y2="201.0" stroke="#1b1b1b" stroke-width="4"/><line x1="274" y1="201.0" x2="824" y2="201.0" stroke="#f2f2f2" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="282.0" y="196.0" font-size="10.5" text-anchor="start" font-weight="normal" fill="#222">C-002  POWER BUTTON GND   24 AWG   BK/WH</text>
+<text x="268.0" y="205.0" font-size="10" text-anchor="end" font-weight="normal" fill="#1f3a5f">pin 16</text>
+<line x1="274" y1="223.0" x2="824" y2="223.0" stroke="#333" stroke-width="5.5"/><line x1="274" y1="223.0" x2="824" y2="223.0" stroke="#d32f2f" stroke-width="4"/>
+<text x="282.0" y="218.0" font-size="10.5" text-anchor="start" font-weight="normal" fill="#222">C-003  BUTTON LED +5V   24 AWG   RD</text>
+<text x="816.0" y="218.0" font-size="10" text-anchor="end" font-weight="normal" fill="#666" font-style="italic">the only thing on this box&#x27;s header 5 V</text>
+<text x="268.0" y="227.0" font-size="10" text-anchor="end" font-weight="normal" fill="#1f3a5f">pin 2</text>
+<line x1="274" y1="245.0" x2="824" y2="245.0" stroke="#333" stroke-width="5.5"/><line x1="274" y1="245.0" x2="824" y2="245.0" stroke="#1b1b1b" stroke-width="4"/>
+<text x="282.0" y="240.0" font-size="10.5" text-anchor="start" font-weight="normal" fill="#222">C-004  BUTTON LED GND   24 AWG   BK</text>
+<text x="268.0" y="249.0" font-size="10" text-anchor="end" font-weight="normal" fill="#1f3a5f">pin 1</text>
+<line x1="274" y1="283.0" x2="824" y2="283.0" stroke="#666" stroke-width="5" stroke-dasharray="10 4" stroke-linecap="round"/>
+<text x="282.0" y="278.0" font-size="10.5" text-anchor="start" font-weight="normal" fill="#222">C-005  FAN HEADER (4-pin PWM)   per maker   cable</text>
+<text x="816.0" y="278.0" font-size="10" text-anchor="end" font-weight="normal" fill="#666" font-style="italic">~0.2 A for three Noctuas: CHECK</text>
+<text x="268.0" y="287.0" font-size="10" text-anchor="end" font-weight="normal" fill="#1f3a5f">CPU fan header</text>
+<line x1="274" y1="343.0" x2="824" y2="343.0" stroke="#666" stroke-width="5" stroke-dasharray="10 4" stroke-linecap="round"/>
+<text x="282.0" y="338.0" font-size="10.5" text-anchor="start" font-weight="normal" fill="#222">C-006  INTAKE FAN   per maker   cable</text>
+<line x1="274" y1="391.0" x2="824" y2="391.0" stroke="#666" stroke-width="5" stroke-dasharray="10 4" stroke-linecap="round"/>
+<text x="282.0" y="386.0" font-size="10.5" text-anchor="start" font-weight="normal" fill="#222">C-007  EXHAUST FAN 1   per maker   cable</text>
+<line x1="274" y1="439.0" x2="824" y2="439.0" stroke="#666" stroke-width="5" stroke-dasharray="10 4" stroke-linecap="round"/>
+<text x="282.0" y="434.0" font-size="10.5" text-anchor="start" font-weight="normal" fill="#222">C-008  EXHAUST FAN 2   per maker   cable</text>
+<text x="816.0" y="434.0" font-size="10" text-anchor="end" font-weight="normal" fill="#666" font-style="italic">off while charging with the H5 off</text>
+<line x1="274" y1="499.0" x2="824" y2="499.0" stroke="#666" stroke-width="5" stroke-dasharray="10 4" stroke-linecap="round"/>
+<text x="282.0" y="494.0" font-size="10.5" text-anchor="start" font-weight="normal" fill="#222">C-009  GPS ANTENNA (MHF4 to SMA)   cable</text>
+<text x="816.0" y="494.0" font-size="10" text-anchor="end" font-weight="normal" fill="#666" font-style="italic">20 cm pigtail; the board feeds the active antenna</text>
+<text x="268.0" y="503.0" font-size="10" text-anchor="end" font-weight="normal" fill="#1f3a5f">J2 MHF4</text>
+<text x="1088.0" y="503.0" font-size="10" text-anchor="end" font-weight="normal" fill="#1f3a5f">SMA bulkhead</text>
+<text x="24.0" y="539.0" font-size="13" text-anchor="start" font-weight="bold" fill="#222">Notes</text>
+<text x="34.0" y="557.0" font-size="11" text-anchor="start" font-weight="normal" fill="#333">- ONE antenna, not V2&#x27;s five: no WiFi, LTE or Bluetooth in this box.</text>
+<text x="34.0" y="575.0" font-size="11" text-anchor="start" font-weight="normal" fill="#333">- The GPS board&#x27;s J3 (PPS out, rev 0.2) goes NOWHERE here - it is for the IMU board, which lives in its own puck on the infotainment side. Leave it unplugged; the test pad beside it is for a scope.</text>
+<text x="34.0" y="593.0" font-size="11" text-anchor="start" font-weight="normal" fill="#333">- Button and rocker go into the front strip BEFORE the front plate: their bodies reach through it into the bay.</text>
+<text x="34.0" y="611.0" font-size="11" text-anchor="start" font-weight="normal" fill="#333">- Pins in the boxes: module / connector pin where known (TBD = not assigned). Join pins (S5-3, D-FL-12 ...) are the same number on both harnesses.</text>
+<text x="34.0" y="629.0" font-size="11" text-anchor="start" font-weight="normal" fill="#333">- Colour codes: base/stripe (BK black, RD red, OR orange, YE yellow, GN green, BU blue, VT violet, GY grey, WH white, BN brown sensor ground, PK pink, TN tan, LB / LG light blue / green). Dashed grey = off-the-shelf cable.</text>
+</svg>

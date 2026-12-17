@@ -1,0 +1,47 @@
+harness,wire,from,from pin,through,through pin,to,to pin,circuit,gauge (AWG),colour,length,note
+P,P-001,USB-C laptop charger,,,,Charger board (ours),J1 USB-C,USB-C IN (20 V),cable,cable,TBD,back wall; 2.92 A input limit (4.38 A with JP1 cut)
+P,P-002,Battery pack,5 mm bullet,,,Pack fuse,,PACK +,14,RD,TBD,pack has NO protection board: the BMS is it
+P,P-004,Battery pack,5 mm bullet,,,JBD BMS SP04S010A,B- pad,PACK - (B-),14,BK,TBD,
+P,P-006,Battery pack,,,,JBD BMS SP04S010A,BC0-BC4,BALANCE LEAD (JST-XH 5),per maker,cable,TBD,CHECK the 4S board's plug layout
+P,P-003,Pack fuse,,,,Charger board (ours),J2 XT30 pin 2 (+),BATTERY + (BAT),12,RD,TBD,
+P,P-005,JBD BMS SP04S010A,P- pad,,,Charger board (ours),J2 XT30 pin 1 (-),BATTERY - (P-),12,BK,TBD,BMS cut-off MOSFETs sit here
+P,P-007,Pack NTC 10 k (103AT),,,,Charger board (ours),J4 JST PH,PACK TEMP (NTC),26,WH,TBD,no charging with J4 empty (or close JP2)
+P,P-008,Charger board (ours),J3 XT30 pin 2 (+),,,Rocker switch (KCD1),,SYS OUT +,14,RD/WH,TBD,"pack or USB-C, whichever is live"
+P,P-010,Charger board (ours),J3 XT30 pin 1 (-),,,Converter board (ours),J1 XT30 pin 1 (-),RAIL -,14,BK/WH,TBD,negative bypasses the rocker
+P,P-009,Rocker switch (KCD1),,,,Converter board (ours),J1 XT30 pin 2 (+),RAIL + (switched),14,RD/YE,TBD,rocker off = nothing draws from the pack
+P,P-011,Converter board (ours),"J2 XT30 (5 A fuse, the HUB output)",,,Rear I/O board (ours),XT30 at the board's left end,CAMERA PORT FEED + (12-20.5 V),18,RD/BU,TBD,V2 spends this output on its hub board; here it runs the camera ports
+P,P-012,Converter board (ours),J2 XT30,,,Rear I/O board (ours),,CAMERA PORT FEED -,18,BK/BU,TBD,
+P,P-014,Converter board (ours),J3 XT30 (10 A fuse),,,ODROID H5 (dash computer),DC jack 5.5/2.1,H5 FEED +12 (TRACO),18,RD/GN,TBD,
+P,P-015,Converter board (ours),J3 XT30,,,ODROID H5 (dash computer),,H5 FEED -,18,BK/GN,TBD,
+P,P-013,Rear I/O board (ours),,,,Camera ports (4),,PORT 5 V (on the board),per board,BU,TBD,LM61495 buck then a TPS2553 per port: the H5 never powers a camera
+D,D-001,ODROID H5 (dash computer),HDMI,,,"ROADOM 10.25"" bar screen",HDMI on the block's left end,SCREEN HDMI,cable,cable,TBD,"SLIM-HEAD plug: the port centres are 5.5 mm behind the lip, so anything thicker than ~9.5 mm will not fit (right-angle plugs do not work on this screen)"
+D,D-002,ODROID H5 (dash computer),rear USB 2.0 port,,,"ROADOM 10.25"" bar screen",HOST USB-C,SCREEN USB-C (power + touch),cable,cable,TBD,one lead carries both (bench-tested 2026-12-04); CHECK the port can hold the draw
+D,D-003,ODROID H5 (dash computer),USB 3.0 port,,,Rear I/O board (ours),FRONT inside socket (under the board),"FRONT CAMERA (USB 3, A-to-A)",cable,cable,TBD,"must be a SPEC A-to-A lead: the board crosses the SuperSpeed pairs, a straight-wired one drops to USB 2"
+D,D-013,ODROID H5 (dash computer),,,,H5 24-pin header,,HEADER (on the board),per maker,cable,TBD,P5 / P6 / P7 are the header's USB 2.0 ports
+D,D-014,ODROID H5 (dash computer),rear USB 2.0 port,,,GPS board (ours),J1 JST PH 4,GPS USB (USB-A to JST PH 4),cable,cable,TBD,"wire BY PIN, not by colour: J1 pin 1 is the BLACK wire (+5 V)"
+D,D-015,ODROID H5 (dash computer),the third rear USB 2.0 port,,,Keyboard + mouse dongle,,KEYBOARD / MOUSE DONGLE,per maker,cable,TBD,"ONE combined receiver (owner, 2026-11-29), which is what keeps a rear port free for the screen"
+D,D-016,ODROID H5 (dash computer),10GbE RJ45,,,Ethernet keystone jack,T568B,"ETHERNET (Cat6 patch, far end punched down)",cable,cable,TBD,
+D,D-004,H5 24-pin header,pin 7,,,Rear I/O board (ours),RIGHT JST PH 4 pin 3,P5 RIGHT CAMERA D+,24,GN,TBD,
+D,D-005,H5 24-pin header,pin 9,,,Rear I/O board (ours),RIGHT pin 2,P5 RIGHT CAMERA D-,24,WH,TBD,
+D,D-006,H5 24-pin header,pin 11,,,Rear I/O board (ours),RIGHT pin 4,P5 RIGHT CAMERA GND,24,BK,TBD,
+D,D-007,H5 24-pin header,pin 21,,,Rear I/O board (ours),REAR JST PH 4 pin 3,P6 REAR CAMERA D+,24,GN,TBD,
+D,D-008,H5 24-pin header,pin 23,,,Rear I/O board (ours),REAR pin 2,P6 REAR CAMERA D-,24,WH,TBD,
+D,D-009,H5 24-pin header,pin 19,,,Rear I/O board (ours),REAR pin 4,P6 REAR CAMERA GND,24,BK,TBD,
+D,D-010,H5 24-pin header,pin 3,,,Rear I/O board (ours),LEFT JST PH 4 pin 3,P7 LEFT CAMERA D+,24,GN,TBD,
+D,D-011,H5 24-pin header,pin 5,,,Rear I/O board (ours),LEFT pin 2,P7 LEFT CAMERA D-,24,WH,TBD,
+D,D-012,H5 24-pin header,pin 6,,,Rear I/O board (ours),LEFT pin 4,P7 LEFT CAMERA GND,24,BK,TBD,
+D,D-017,PEAK PCAN-M.2 card,channel 1,,,Rear I/O board (ours),SUR header 1,CAN1 ENGINE (JST SUR 5),cable,cable,TBD,"PEAK's own patch cable, unchanged: pin 3 GND, 4 H, 5 L"
+D,D-018,PEAK PCAN-M.2 card,channel 2,,,Rear I/O board (ours),SUR header 2,CAN2 BODY (JST SUR 5),cable,cable,TBD,500 kbit/s; the others 1 Mbit/s
+D,D-019,PEAK PCAN-M.2 card,channel 3,,,Rear I/O board (ours),SUR header 3,CAN3 TRANS (JST SUR 5),cable,cable,TBD,
+D,D-020,PEAK PCAN-M.2 card,channel 4,,,Rear I/O board (ours),SUR header 4,CAN4 TYRE (JST SUR 5),cable,cable,TBD,
+D,D-021,Rear I/O board (ours),,,,CAN panel connector,"ENGINE 1-3, BODY 4-6, TRANS 7-9, TYRE 10-12",FOUR BUSES OUT (on the board),per board,VT,TBD,"H, L and its OWN ground per bus: PEAK isolates every channel, so the four grounds never meet"
+D,D-022,Rear I/O board (ours),,,,Terminator DIP (4-way),,TERMINATORS (on the board),per board,GY,TBD,lever on = 120 R across that bus's H-L; no wiring leaves the board
+C,C-001,H5 24-pin header,pin 17 PWR_BTN#,,,Power button + ring LED,,POWER BUTTON,24,YE,TBD,momentary to ground = Windows power button
+C,C-002,H5 24-pin header,pin 16,,,Power button + ring LED,,POWER BUTTON GND,24,BK/WH,TBD,
+C,C-003,H5 24-pin header,pin 2,,,Power button + ring LED,,BUTTON LED +5V,24,RD,TBD,the only thing on this box's header 5 V
+C,C-004,H5 24-pin header,pin 1,,,Power button + ring LED,,BUTTON LED GND,24,BK,TBD,
+C,C-005,ODROID H5 (dash computer),CPU fan header,,,3-way fan splitter (NA-SC1),,FAN HEADER (4-pin PWM),per maker,cable,TBD,~0.2 A for three Noctuas: CHECK
+C,C-006,3-way fan splitter (NA-SC1),,,,Intake fan NF-A9x14,,INTAKE FAN,per maker,cable,TBD,
+C,C-007,3-way fan splitter (NA-SC1),,,,Exhaust fan NF-A6x15 (1),,EXHAUST FAN 1,per maker,cable,TBD,
+C,C-008,3-way fan splitter (NA-SC1),,,,Exhaust fan NF-A6x15 (2),,EXHAUST FAN 2,per maker,cable,TBD,off while charging with the H5 off
+C,C-009,GPS board (ours),J2 MHF4,,,GPS antenna bulkhead,SMA bulkhead,GPS ANTENNA (MHF4 to SMA),cable,cable,TBD,20 cm pigtail; the board feeds the active antenna
