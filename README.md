@@ -7,6 +7,8 @@ computer on the bench, before any of it goes in a car.
 
 ![Dash Bench Box in CAD: 10.25" bar screen, four screen button caps and two exhaust grilles on top, power button and rocker, carry handle](images/dash-bench-box-front.png)
 
+![The back: Ethernet keystone top left, the 12-way CAN connector under it, the terminator DIP and the four USB-A camera sockets in a row, the 92 mm intake fan on the right, and the USB-C charge port low on the right](images/dash-bench-box-back.png)
+
 It is the sister of the [Bench Box V2](https://github.com/LionheadGuy/bench-box-v2): the same computer, battery,
 charger, converter, fans, handle and feet, in a wider, lower case. What it adds is the CAN and camera side; what it
 leaves out is WiFi, LTE, Bluetooth, the USB hub and the Stream Deck dock, none of which a dash computer needs.
